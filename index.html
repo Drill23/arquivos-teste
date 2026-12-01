@@ -1,10 +1,10 @@
 <!doctype html><html lang="pt-br"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lume TV 2.3.3 teste</title>
 <body style="font-family:sans-serif;background:#111;color:#eee;text-align:center;padding:40px 16px">
-<h2>Lume TV 2.3.3 (Android ARM64)</h2><p>26 MB</p>
+<h2>Lume TV 2.3.4 (Android)</h2><p>51 MB</p>
 <button id="b" style="font-size:20px;padding:14px 28px;border-radius:12px;border:0;background:#2e7dff;color:#fff">Baixar APK</button>
 <p id="s"></p>
 <script>
-const parts=["p00","p01"],base="https://raw.githubusercontent.com/Drill23/arquivos-teste/main/parts3/";
+const parts=["p00","p01","p02","p03"],base="https://raw.githubusercontent.com/Drill23/arquivos-teste/main/parts4/";
 b.onclick=async()=>{b.disabled=true;const bl=[];for(let i=0;i<parts.length;i++){s.textContent="Baixando "+(i+1)+" de "+parts.length+"...";const r=await fetch(base+parts[i]);bl.push(await r.blob());}
-const f=new Blob(bl,{type:"application/vnd.android.package-archive"});const a=document.createElement("a");a.href=URL.createObjectURL(f);a.download="Lume-TV-2.3.3-ARM64.apk";document.body.appendChild(a);a.click();s.textContent="Pronto! Abra o arquivo baixado pra instalar.";b.disabled=false;};
+const f=new Blob(bl,{type:"application/vnd.android.package-archive"});const a=document.createElement("a");a.href=URL.createObjectURL(f);a.download="Lume-TV-2.3.4-Android.apk";document.body.appendChild(a);a.click();s.textContent="Pronto! Abra o arquivo baixado pra instalar.";b.disabled=false;};
 </script></body></html>
